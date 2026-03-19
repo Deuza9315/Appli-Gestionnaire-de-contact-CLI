@@ -110,5 +110,20 @@ pytest tests/ -v
 ## 📋 Dépendances
 
 - Python 3.8+
-- `pytest` (tests uniquement)
-# Appli-Gestionnaire-de-contact-CLI
+- `pytest` (pour les tests uniquement)
+
+---
+
+## 🛠️ Aide
+
+Pour voir toutes les options disponibles :
+
+```bash
+python main.py --help
+```
+
+Ou pour une commande spécifique :
+
+```bash
+python main.py add --help
+```
